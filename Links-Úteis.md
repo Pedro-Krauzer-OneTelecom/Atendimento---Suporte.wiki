@@ -5,8 +5,8 @@
 1. [Vericar fabricante pelo MACADDRESS](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#vericar-fabricante-pelo-macaddress)
 1. [Verificar portabilidade de linhas no Brasil](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#verificar-portabilidade-de-linhas-no-brasil)
 1. [Calculadora IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#calculadora-ip)
-1. [Conversor de Áudio (Usado para subir áudios no IPBX)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#conversor-de-%C3%81udio-usado-para-subir-%C3%A1udios-no-ipbx)
-1. Conversor de Áudio (Usado para subir áudios no IPBX)
+1. [Teste de portas para redirecionamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis/_edit#teste-de-portas-para-redirecionamento)
+1. [Conversor de Áudio (Usado para subir áudios no IPBX)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis/_edit#conversor-de-%C3%81udio-usado-para-subir-%C3%A1udios-no-ipbx)
 ---
 
 ### Erros E1 Khomp

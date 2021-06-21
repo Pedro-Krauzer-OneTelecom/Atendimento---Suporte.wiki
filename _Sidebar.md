@@ -4,3 +4,4 @@
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))
 1. [Comandos Parks (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Parks-(Resumido))
 1. [Huawei Provisionamento (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido))
+1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)

@@ -1,2 +1,2 @@
-1. Home - OneTelecom
-1. N1 Procedimentos Internet
+1. [Home - OneTelecom](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki)
+1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)

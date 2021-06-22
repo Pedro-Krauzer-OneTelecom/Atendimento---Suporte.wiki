@@ -18,33 +18,59 @@
 ---
 
 ### Mostrar as configurações
-``show running-config``
+
+```
+show running-config
+```
 
 ### Mostrar aparelhos conectados
-``show arp``
+
+```
+show arp
+```
 
 ### Mostrar se há um cabo conectado na lan 1 ou 2
 (substitua o "x" pelo número da porta)
 
-``show interface giga-ethernet0/0/x``
+```
+show interface giga-ethernet0/0/x
+```
 
 ### Mostra o SERIAL do Parks
-``show inventory``
+
+```
+show inventory
+```
 
 ### Mostra o tempo que a ONU está ligada
-``show uptime``
+
+```
+show uptime
+```
 
 ### Mostra a versão do Parks
-``show version``
+
+```
+show version
+```
 
 ### Mostra as linhas registradas
-``show sip-ua register status``
+
+```
+show sip-ua register status
+```
 
 ### Mostra ligações em andamento
-``show sip dialogs``
+
+```
+show sip dialogs
+```
 
 ### Mostra sinal dBm
-``show gpon power-level``
+
+```
+show gpon power-level
+```
 
 ### Linha Muda apenas de um lado na Parks, rodar comandos abaixo
 (Pode copiar todas as 9 linhas do script abaixo e colar direto na ONT)

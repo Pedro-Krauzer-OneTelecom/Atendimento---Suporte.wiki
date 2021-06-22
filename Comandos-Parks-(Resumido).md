@@ -152,3 +152,39 @@ ppp password 1234
 end
 copy r s
 ```
+
+### OBSERVAÇÕES: Cuidas as VLANs, deve manter 52 ce 52 ou 25 para 25.
+
+```
+conf t
+no interface pppoe1
+!
+no interface virtual-ethernet0/0/0.25
+!
+interface virtual-ethernet0/0/0.52
+no multicast
+pppoe 1
+no shutdown
+!
+!
+!
+interface pppoe1
+ip access-group bloqueio in
+ip address negotiated
+ip nat masquerade out
+ipv6 address autoconfig
+ipv6 address dhcp pd Platina
+ipv6 enable
+multicast
+ppp authentication pap
+ppp ipcp default-route
+ppp ipcp dns-request
+ppp password tognG57LhAA
+ppp username 95252045000160_4351
+no shutdown
+!
+!
+!
+end
+copy r s
+```

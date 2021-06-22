@@ -9,3 +9,4 @@
 1. [IT 037. Ramal Digital Cloud Softphone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT-037.-Ramal-Digital-Cloud-Softphone)
 1. [IT 040. PPPoE no D Link (DIR 615)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---040.-PPPoE-no-D-Link-(DIR-615))
 1. [IT 041. PPPoE no TP Link (TD W9970)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---041.-PPPoE-no-TP-Link-(TD-W9970))
+1. [IT 044. Sinal GPON nas OLTs (Huawei e Parks)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---044.-Sinal-GPON-nas-OLTs-(Huawei-e-Parks))

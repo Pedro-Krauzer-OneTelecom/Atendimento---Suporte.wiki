@@ -14,6 +14,7 @@
 1. [Parks, shopping outlet NH - problema de telefone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#parks-shopping-outlet-nh---problema-de-telefone)
 1. [Parks ivoti](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#parks-ivoti)
 1. [Configurar DMZ](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#configurar-dmz)
+1. [Trocar usuário PPPoE](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Parks-%28Resumido%29/_edit#trocar-usu%C3%A1rio-pppoe)
 
 ---
 
@@ -134,4 +135,20 @@ ip nat DMZ in
 end
 !
 copy r s 
+```
+
+### Trocar usuário PPPoE
+
+- Algumas vezes, por necessidade ou carater de teste, precisamos modificar o usuário ou a senha de autenticação do PPPoE Client da ONU.
+- Para evitar de refazer toda a configuração, segue abaixo um exemplo para mudar somente o usuário e senha do PPPoE:
+
+```
+conf t
+!
+interface pppoe1
+ppp username teste
+ppp password 1234
+!
+end
+copy r s
 ```

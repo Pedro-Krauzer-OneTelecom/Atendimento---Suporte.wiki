@@ -153,7 +153,7 @@ end
 copy r s
 ```
 
-### OBSERVAÇÕES: Cuidas as VLANs, deve manter 52 ce 52 ou 25 para 25.
+### OBSERVAÇÕES: Cuidas as VLANs, deve manter 52 se 52 ou 25 para 25.
 
 ```
 conf t

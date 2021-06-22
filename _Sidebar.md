@@ -8,3 +8,4 @@
 1. [IT 020. Ramal Digital MicroSip](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---020.-Ramal-Digital-MicroSip)
 1. [IT 037. Ramal Digital Cloud Softphone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT-037.-Ramal-Digital-Cloud-Softphone)
 1. [IT 040. PPPoE no D Link (DIR 615)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---040.-PPPoE-no-D-Link-(DIR-615))
+1. [IT 041. PPPoE no TP Link (TD W9970)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---041.-PPPoE-no-TP-Link-(TD-W9970))

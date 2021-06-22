@@ -5,24 +5,31 @@
 1. [Comentário para o chamado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#coment%C3%A1rio-para-o-chamado)
 ---
 ### Verificar ONUs para provisionar
-``display ont autofind all``
-
-### Acessar a Interface da ONU
 
 ```
-EDITANDO **PON** E **SERIAL**
-ont add <***PON***> sn-auth <***SERIAL***> omci ont-lineprofile-id 20 ont-srvprofile-id 20
-SAIR DA INTERFACE
+display ont autofind all
+```
+
+### Acessar a Interface da ONU
+- Editando *PON* e *SERIAL*
+
+```
+ont add <PON> sn-auth <SERIAL> omci ont-lineprofile-id 20 ont-srvprofile-id 20
+```
+
+- Sair da Interface
+
+```
 quit
 ```
 
 ### Adicionando as Gemports
+- Mudando apenas *INTERFACE*, *PON* e *ID* da ONU
 
 ```
-MUDANDO APENAS **INTERFACE**, **PON** E **ID** DA ONU
-service-port vlan 52 gpon X/x/XX ont <**ID**> gemport 1 multi-service user-vlan 52 rx-cttr 10 tx-cttr 10
-service-port vlan 50 gpon X/x/XX ont <**ID**> gemport 2 multi-service user-vlan 50 rx-cttr 11 tx-cttr 11
-service-port vlan 25 gpon X/x/XX ont <**ID**> gemport 3 multi-service user-vlan 25 rx-cttr 10 tx-cttr 10
+service-port vlan 52 gpon X/x/XX ont <ID> gemport 1 multi-service user-vlan 52 rx-cttr 10 tx-cttr 10
+service-port vlan 50 gpon X/x/XX ont <ID> gemport 2 multi-service user-vlan 50 rx-cttr 11 tx-cttr 11
+service-port vlan 25 gpon X/x/XX ont <ID> gemport 3 multi-service user-vlan 25 rx-cttr 10 tx-cttr 10
 ```
 
 ### Comentário para o chamado

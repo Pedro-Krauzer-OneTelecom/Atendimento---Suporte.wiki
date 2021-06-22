@@ -11,5 +11,4 @@
 1. [IT 041. PPPoE no TP Link (TD W9970)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---041.-PPPoE-no-TP-Link-(TD-W9970))
 1. [IT 044. Sinal GPON nas OLTs (Huawei e Parks)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---044.-Sinal-GPON-nas-OLTs-(Huawei-e-Parks))
 1. [IT 050. Testes de Portabilidade](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---050.-Testes-de-Portabilidade)
-1. [IT 050. Testes de Portabilidade](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---050.-Testes-de-Portabilidade)
-1. [IT 060. Respostas de E mail SAC e Suporte](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---060.-Respostas-de-E-mail---SAC)
+1. [IT 060. Respostas de E mail SAC e Suporte](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---060.-Respostas-de-E-mail----SAC-e-Suporte)

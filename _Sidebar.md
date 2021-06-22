@@ -6,3 +6,4 @@
 1. [Huawei Provisionamento (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido))
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
 1. [IT 020. Ramal Digital MicroSip](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---020.-Ramal-Digital-MicroSip)
+1. [IT 037. Ramal Digital Cloud Softphone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT-037.-Ramal-Digital-Cloud-Softphone)

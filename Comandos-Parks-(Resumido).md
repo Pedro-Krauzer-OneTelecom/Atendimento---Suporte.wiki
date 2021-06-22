@@ -89,7 +89,7 @@ copy r s
 
 ### Mais comandos Parks disponíveis no site
 https://atendimentoparks.freshdesk.com/support/login
-- E-mail: supote@onetelecom.net.br
+- E-mail: suporte@onetelecom.net.br
 - Senha 12345678
 
 ### Redirecionamento de Portas

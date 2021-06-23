@@ -1,12 +1,12 @@
 # Índice
-1. [Erros E1 Khomp](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#erros-e1-khomp)
-1. [Manual E1 Khomp](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#manual-e1-khomp)
-1. [Códigos de Sinalização SIP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#c%C3%B3digos-de-sinaliza%C3%A7%C3%A3o-sip)
-1. [Vericar fabricante pelo MACADDRESS](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#vericar-fabricante-pelo-macaddress)
-1. [Verificar portabilidade de linhas no Brasil](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#verificar-portabilidade-de-linhas-no-brasil)
-1. [Calculadora IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#calculadora-ip)
-1. [Teste de portas para redirecionamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis/_edit#teste-de-portas-para-redirecionamento)
-1. [Conversor de Áudio (Usado para subir áudios no IPBX)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis/_edit#conversor-de-%C3%81udio-usado-para-subir-%C3%A1udios-no-ipbx)
+1. [Erros E1 Khomp](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#erros-e1-khomp)
+1. [Manual E1 Khomp](/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-Úteis#manual-e1-khomp)
+1. [Códigos de Sinalização SIP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#c%C3%B3digos-de-sinaliza%C3%A7%C3%A3o-sip)
+1. [Vericar fabricante pelo MACADDRESS](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#vericar-fabricante-pelo-macaddress)
+1. [Verificar portabilidade de linhas no Brasil](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#verificar-portabilidade-de-linhas-no-brasil)
+1. [Calculadora IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#calculadora-ip)
+1. [Teste de portas para redirecionamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#teste-de-portas-para-redirecionamento)
+1. [Conversor de Áudio (Usado para subir áudios no IPBX)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis#conversor-de-%C3%81udio-usado-para-subir-%C3%A1udios-no-ipbx)
 ---
 
 ### Erros E1 Khomp

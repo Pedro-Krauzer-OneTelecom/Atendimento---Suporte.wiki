@@ -1,16 +1,16 @@
 ---
 ## Índice
-1. [Sem acesso geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#10---sem-acesso-geral)
-1. [Sem acesso cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#sem-acesso-cabo)
-1. [Sem acesso wifi](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#sem-acesso-wifi)
-1. [Sem acesso/lentidão site específico](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#sem-acessolentid%C3%A3o-site-espec%C3%ADfico)
-1. [Lentidão geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#lentid%C3%A3o-geral)
-1. [Lentidão cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#lentid%C3%A3o-cabo)
-1. [Lentidão wifi](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#lentid%C3%A3o-wifi)
-1. [Instabilidade/Quedas em geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#instabilidadequedas-em-geral)
-1. [Não recebe velocidade contratada](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#n%C3%A3o-recebe-velocidade-contratada)
-1. [Perguntas que devem ser respondidas para lentidão](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#perguntas-que-devem-ser-respondidas-para-lentid%C3%A3o)
-1. [Perguntas que devem ser respondidas para sem acesso](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#perguntas-que-devem-ser-respondidas-para-sem-acesso)
+1. [Sem acesso geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#sem-acesso-geral)
+1. [Sem acesso cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#sem-acesso-cabo)
+1. [Sem acesso wifi](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#sem-acesso-wifi)
+1. [Sem acesso/lentidão site específico](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#sem-acessolentid%C3%A3o-site-espec%C3%ADfico)
+1. [Lentidão geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#lentid%C3%A3o-geral)
+1. [Lentidão cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#lentid%C3%A3o-cabo)
+1. [Lentidão cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#lentid%C3%A3o-wifi)
+1. [Instabilidade/Quedas em geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#instabilidadequedas-em-geral)
+1. [Não recebe velocidade contratada](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#n%C3%A3o-recebe-velocidade-contratada)
+1. [Perguntas que devem ser respondidas para lentidão](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#perguntas-que-devem-ser-respondidas-para-lentid%C3%A3o)
+1. [Perguntas que devem ser respondidas para sem acesso](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet#perguntas-que-devem-ser-respondidas-para-sem-acesso)
 ---
 
 ### Sem acesso geral

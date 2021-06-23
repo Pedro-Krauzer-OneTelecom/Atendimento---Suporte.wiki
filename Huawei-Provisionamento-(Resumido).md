@@ -2,7 +2,9 @@
 1. [Verificar ONUs para provisionar](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#verificar-onus-para-provisionar)
 1. [Acessar a Interface da ONU](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#acessar-a-interface-da-onu)
 1. [Adicionando as Gemports](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#adicionando-as-gemports)
+1. [Modificar a descrição da ONU](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-%28Resumido%29/_edit#modificar-a-descri%C3%A7%C3%A3o-da-onu)
 1. [Comentário para o chamado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#coment%C3%A1rio-para-o-chamado)
+
 ---
 ### Verificar ONUs para provisionar
 
@@ -30,6 +32,13 @@ quit
 service-port vlan 52 gpon X/x/XX ont <ID> gemport 1 multi-service user-vlan 52 rx-cttr 10 tx-cttr 10
 service-port vlan 50 gpon X/x/XX ont <ID> gemport 2 multi-service user-vlan 50 rx-cttr 11 tx-cttr 11
 service-port vlan 25 gpon X/x/XX ont <ID> gemport 3 multi-service user-vlan 25 rx-cttr 10 tx-cttr 10
+```
+
+### Modificar a descrição da ONU
+- A descrição tem que conter, primeiramente, o nome do cliente e o número de contrato.
+
+```
+ont modify PON ID desc DESCRICAO
 ```
 
 ### Comentário para o chamado

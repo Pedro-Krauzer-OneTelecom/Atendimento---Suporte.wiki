@@ -4,7 +4,7 @@
 1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
 ---
-### Provisionamento
+### ITs de Provisionamento
 ---
 ### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))

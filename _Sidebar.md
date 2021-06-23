@@ -1,10 +1,17 @@
+### Uso Geral
 1. [Home - OneTelecom](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki)
-1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)
 1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis)
+1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)
+1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
+---
+### Provisionamento
+---
+### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))
 1. [Comandos Parks (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Parks-(Resumido))
 1. [Huawei Provisionamento (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido))
-1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
+---
+### ITs de Uso Geral
 1. [IT 020. Ramal Digital MicroSip](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---020.-Ramal-Digital-MicroSip)
 1. [IT 037. Ramal Digital Cloud Softphone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT-037.-Ramal-Digital-Cloud-Softphone)
 1. [IT 040. PPPoE no D Link (DIR 615)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---040.-PPPoE-no-D-Link-(DIR-615))

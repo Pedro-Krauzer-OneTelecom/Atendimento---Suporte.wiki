@@ -1,8 +1,8 @@
 # Índice
-1. [Mostra o MACADDRESS dos dispositivos conectados por cabo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#mostra-o-macaddress-dos-dispositivos-conectados-por-cabo-na-huawei)
-1. [Verificar equipamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#verificar-equipamento)
-1. [Verificar sinal](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#verificar-sinal)
-1. [Pesquisa o sinal pelo ID específico do cliente](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/_new#pesquisa-o-sinal-pelo-id-espec%C3%ADfico-do-cliente)
+1. [Mostra o MACADDRESS dos dispositivos conectados por cabo na Huawei](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)#mostra-o-macaddress-dos-dispositivos-conectados-por-cabo-na-huawei)
+1. [Verificar equipamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)#verificar-equipamento)
+1. [Verificar sinal](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)#verificar-sinal)
+1. [Pesquisa o sinal pelo ID específico do cliente](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)#pesquisa-o-sinal-pelo-id-espec%C3%ADfico-do-cliente)
 ---
 
 ### Mostra o MACADDRESS dos dispositivos conectados por cabo na Huawei

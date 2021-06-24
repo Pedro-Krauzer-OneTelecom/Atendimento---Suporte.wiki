@@ -1,5 +1,4 @@
 ### Uso Geral
-1. [Home - OneTelecom](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom)
 1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis)
 1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)

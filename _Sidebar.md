@@ -5,7 +5,7 @@
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
 ---
 ### ITs de Provisionamento
-1. [Após isso a ONU estará provisionada](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---002.-Provisionando-ONU-Huawei-Bridge)
+1. [IT 002. Provisionando ONU Huawei Bridge](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---002.-Provisionando-ONU-Huawei-Bridge)
 ---
 ### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))

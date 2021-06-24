@@ -11,6 +11,7 @@
 1. [IT 015. Provisionar ONU PARKS](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---015.-Provisionar-ONU-PARKS) - Comandos para provisionar uma Parks em modo bridge.
 1. [IT 021. ONU Parks em modo BRIDGE](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---021.-ONU-Parks-em-modo-BRIDGE) - Comandos para habilitar o modo bridge no Parks.
 1. [IT 026. Provisionar ONU Huawei na OLT](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---026.-Provisionar-ONU-Huawei-na-OLT) - Comandos com detalhes de como provisionar Huawei.
+1. [IT 027. ONU Huawei Link Dedicado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---027.-ONU-Huawei---Link-Dedicado) - Como provisionar uma ONU Huawei para link dedicado.
 ---
 ### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)) - Desde Telnets básicos até OLTs complexos.

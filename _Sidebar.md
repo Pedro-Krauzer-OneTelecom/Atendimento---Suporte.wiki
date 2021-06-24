@@ -6,6 +6,7 @@
 ---
 ### ITs de Provisionamento
 1. [IT 002. Provisionando ONU Huawei Bridge](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---002.-Provisionando-ONU-Huawei-Bridge)
+1. [IT 015. Provisionar ONU PARKS](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---015.-Provisionar-ONU-PARKS)
 ---
 ### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))

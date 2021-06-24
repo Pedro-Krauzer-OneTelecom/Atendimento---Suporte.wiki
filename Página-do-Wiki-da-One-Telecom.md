@@ -4,7 +4,7 @@
 # Índice
 ### [Uso Geral](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#uso-geral-1)
 1. [Home - OneTelecom](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#home---onetelecom)
-1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#links-%C3%9Ateis)
+1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis)
 1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#n1-procedimentos-internet)
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#tabela-utiliza%C3%A7%C3%A3o-de-portas)
 ### [ITs de Provisionamento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/P%C3%A1gina-do-Wiki-da-One-Telecom#its-de-provisionamento-1)

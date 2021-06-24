@@ -25,7 +25,7 @@
 1. [IT 041. PPPoE no TP Link (TD W9970)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---041.-PPPoE-no-TP-Link-(TD-W9970)) - Criar uma conexão PPPoE em um TP-Link TD W9970.
 1. [IT 044. Sinal GPON nas OLTs (Huawei e Parks)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---044.-Sinal-GPON-nas-OLTs-(Huawei-e-Parks)) - Como verificar o nível de sinal nas OLTs.
 1. [IT 050. Testes de Portabilidade](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---050.-Testes-de-Portabilidade) - Como agendar, coletar e validar os testes de portabilidade.
-1. [IT 060. Respostas de E mail SAC e Suporte](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---060.-Respostas-de-E-mail----SAC-e-Suporte) - Respostas padrão de e-mail para texto rápido.
+1. [IT 060. Respostas de E mail Suporte](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---060.-Respostas-de-E-mail--Suporte) - Respostas padrão de e-mail para texto rápido.
 1. [IT 068. Criando Ramal Cloud SoftPhone](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---068.-Criando-Ramal-Cloud-SoftPhone) - Como criar um ramal Cloud e atualizar o Server via SSH.
 1. [IT 061. Topologia da Rede de Condomínios](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---061.-Topologia-da-Rede-de-Condom%C3%ADnios) - Ilustração da topologia de rede dos condomínios.
 1. [IT 062. Firmware e IP de Gerência do Overtek OT 4040VW](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---062.-Firmware-e-IP-de-Ger%C3%AAncia-do-Overtek-OT-4040VW) - Como configurar e atualizar um Overtek.

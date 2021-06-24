@@ -1,5 +1,5 @@
 - Resumo dos assuntos encontrados nas demais páginas da wiki.
-- Para visualizar os conteúdos, acessar o menu lateral abaixo de ``Pages``.
+- Para visualizar os conteúdos, acessar o menu lateral, logo abaixo de ``Pages``.
 ---
 # Índice
 ### Uso Geral

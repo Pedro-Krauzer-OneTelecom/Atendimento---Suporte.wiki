@@ -5,7 +5,6 @@
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
 ---
 ### ITs de Provisionamento
-# W.O.R.K - IN - P.R.O.G.R.E..S.S
 ---
 ### Comandos Resumidos
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))

@@ -46,13 +46,17 @@ ont modify PON ID desc DESCRICAO
 ```
 {quote}
 {code}
-          ONU SN : 485754439EF0C0A3
-      Patrimônio : ONE 5298
-          Cidade : Novo Hamburgo
-     Endereço IP : 10.141.28.122
-Rx optical power : -19.79
-Tx optical power : -24.56
-        Metragem : 200m
+          ONU SN : SERIAL_DA_ONU
+      Patrimônio : ONE 0000
+          Cidade : MUNICIPIO
+            SSID : NOME_DA_WIFI
+           Senha : SENHA_DA_WIFI
+    ppp username : PPPOE_DO_CONTRATO
+    ppp password : SENHA_DA_PPPOE
+     Endereço IP : ENDEREÇO_ATRIBUIDO
+Rx optical power : -00.00
+Tx optical power : -00.00
+Metragem: 00m
 {code}
 {quote}
 ```

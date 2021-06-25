@@ -2,6 +2,7 @@
 1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis)
 1. [N1 Procedimentos Internet](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/N1---Procedimentos-Internet)
 1. [Tabela Utilização de Portas](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Tabela-Utiliza%C3%A7%C3%A3o-de-Portas)
+1. [Criação de Usuários JIRA](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA)
 ---
 ### ITs de Provisionamento
 1. [IT 002. Provisionando ONU Huawei Bridge](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---002.-Provisionando-ONU-Huawei-Bridge)

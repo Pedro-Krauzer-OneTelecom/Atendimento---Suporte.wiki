@@ -28,9 +28,9 @@
 ![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar02.png)
 
 ```
-   Nome de usuário : nome.usuario
-     Nome completo : Razão_Social_do_Cliente
-E-mail do contrato : endereço@mail.com
+1 - Usuário (nome.sobrenome)
+2 - Razão Social do Cliente
+3 - E-mail do contrato
 ```
 
 - Caso não exista nenhum usuário, começar o processo de criação.

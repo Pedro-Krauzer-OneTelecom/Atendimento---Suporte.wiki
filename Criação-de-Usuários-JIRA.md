@@ -25,13 +25,13 @@
 - Validar se o usuário já não existe dentro do sistema.
 - Existem três formas de validação:
 
-![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar02.png)
-
 ```
 1 - Usuário (nome.sobrenome)
 2 - Razão Social do Cliente
 3 - E-mail do contrato
 ```
+
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar02.png)
 
 - Caso não exista nenhum usuário, começar o processo de criação.
 
@@ -59,6 +59,16 @@ Documentos > Operacoes > ONE Drive > Suporte > JIRA
 
 - Editar a planilha dentro do navegador para que sincronize sua atualização.
 - Segue abaixo um exemplo de como deve ser atualizada a planilha:
+
+```
+Da esquerda para a direita
+1 - Razão Social
+2 - CNPJ
+3 - E-mail do contrato
+4 - Usuário
+5 - Senha
+6 - Confirmação de envio (e-mail)
+```
 
 ![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar05.png)
 

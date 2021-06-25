@@ -17,7 +17,7 @@
 - Logar em uma conta com permissões de administrador no JIRA.
 - Menu da engrenagem no canto superior direito > ``Gerenciamento de Usuário``
 
----------------------------------------------------------Capturar01
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar01.png)
 
 - Inserir a senha novamente para confirmar a permissão de administrador.
 
@@ -25,7 +25,7 @@
 - Validar se o usuário já não existe dentro do sistema.
 - Existem três formas de validação:
 
----------------------------------------------------------Capturar02
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar02.png)
 
 ```
    Nome de usuário : nome.usuario
@@ -45,7 +45,7 @@ Nome Completo : Razão_Social_do_Cliente
        E-mail : endereço do CRM
 ```
 
----------------------------------------------------------Capturar03
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar03.png)
 
 ### Atualização da planilha
 - Resta atualizar a planilha no OneDrive da One Telecom > Suporte.
@@ -55,12 +55,12 @@ Nome Completo : Razão_Social_do_Cliente
 Documentos > Operacoes > ONE Drive > Suporte > JIRA
 ```
 
----------------------------------------------------------Capturar04
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar04.png)
 
 - Editar a planilha dentro do navegador para que sincronize sua atualização.
 - Segue abaixo um exemplo de como deve ser atualizada a planilha:
 
----------------------------------------------------------Capturar05
+![](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/blob/main/Criar_Usuarios_Capturar05.png)
 
 ### E-mail padrão para criação de usuário
 - Segue abaixo o modelo padrão para envio no endereço de e-mail do CRM do cliente:

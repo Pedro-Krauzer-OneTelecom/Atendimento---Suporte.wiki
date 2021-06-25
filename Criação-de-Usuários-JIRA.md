@@ -1,0 +1,81 @@
+# Índice
+
+----
+
+## Objetivo do Documento
+- Instruções de como criar um usuário no JIRA para usuários Pessoa Jurídica.
+- Vai desde senhas padrão, resposta por e-mail, até atualização da planilha no Drive.
+
+### Acessando o painel de criação.
+- Logar em uma conta com permissões de administrador no JIRA.
+- Menu da engrenagem no canto superior direito > ``Gerenciamento de Usuário``
+
+---------------------------------------------------------Capturar01
+
+- Inserir a senha novamente para confirmar a permissão de administrador.
+
+### Validando se o usuário já existe
+- Validar se o usuário já não existe dentro do sistema.
+- Existem três formas de validação:
+
+---------------------------------------------------------Capturar02
+
+```
+   Nome de usuário : nome.usuario
+     Nome completo : Razão_Social_do_Cliente
+E-mail do contrato : endereço@mail.com
+```
+
+- Caso não exista nenhum usuário, começar o processo de criação.
+
+### Criação de um usuário novo
+- Segue abaixo o modelo padrão para criação de usuário e senha:
+
+```
+      Usuário : primeiroNome.segundoNome
+        Senha : primeiroNome@anoAtual
+Nome Completo : Razão_Social_do_Cliente
+       E-mail : endereço do CRM
+```
+
+---------------------------------------------------------Capturar03
+
+### Atualização da planilha
+- Resta atualizar a planilha no OneDrive da One Telecom > Suporte.
+- O documento localiza-se no seguinte diretório:
+
+```
+Documentos > Operacoes > ONE Drive > Suporte > JIRA
+```
+
+---------------------------------------------------------Capturar04
+
+- Editar a planilha dentro do navegador para que sincronize sua atualização.
+- Segue abaixo um exemplo de como deve ser atualizada a planilha:
+
+---------------------------------------------------------Capturar05
+
+### E-mail padrão para criação de usuário
+- Segue abaixo o modelo padrão para envio no endereço de e-mail do CRM do cliente:
+
+```
+Assunto: NOVO PORTAL DE ATENDIMENTO ONE TELECOM
+
+Olá! Prezado NOME DO CLIENTE
+
+Estamos disponibilizando acesso ao nosso novo portal de atendimento. Agora, além de nossos já conhecidos canais por telefone, e-mail e WhatsApp, você também poderá abrir, acompanhar e interagir diretamente nos chamados através do "Portal do Cliente ONE Telecom".
+Em anexo enviamos um documento com as informações necessárias e explicativas de como efetuar as ações corretamente dentro do Portal e abaixo segue suas credenciais de acesso.
+
+Usuário: usuario
+Senha: senha
+Link de acesso: http://suporte.onetelecom.net.br:8080/servicedesk/customer/portal/10
+
+Havendo alguma dúvida, entre em contato conosco ou abra seu chamado de "Dúvida" que ficaremos felizes em saná-las.
+A Equipe ONE Telecom agradece!
+```
+
+- Enviar em anexo o documento ``ABERTURA DE CHAMADO NO PORTAL DO CLIENTE ONE TELECOM.pdf`` compartilhado internamente.
+
+### Finalizando o chamado
+- Após efetuar todos os procedimentos, o chamado está pronto para ser encerrado.
+- Basta apenas registrar em um comentário que o usuário foi criado, e-mail formalizado e planilha atualizada.

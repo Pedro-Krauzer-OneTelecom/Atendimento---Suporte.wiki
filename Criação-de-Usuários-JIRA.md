@@ -49,7 +49,7 @@ Nome Completo : Razão_Social_do_Cliente
 
 ### Atualização da planilha
 - Resta atualizar a planilha no OneDrive da One Telecom > Suporte.
-- O documento localiza-se no seguinte diretório:
+- O documento localiza-se no seguinte diretório, ou [clique aqui](https://brg2.sharepoint.com/sites/onetelecom/Documentos/Forms/AllItems.aspx?originalPath=aHR0cHM6Ly9icmcyLnNoYXJlcG9pbnQuY29tLzpmOi9zL29uZXRlbGVjb20vRXZ2LUxWZEwxMFZJcHVoMXhoOUhZbThCMXN5RklYRzdjcm5TakdfTzltNDQ1UT9ydGltZT1sVXpiUzNRMjJVZw&viewid=2b7d08b8%2D71d0%2D49cf%2D8b12%2D2d1d43c3052a&id=%2Fsites%2Fonetelecom%2FDocumentos%2FOperacoes%2FONE%20Drive%2FSuporte%2FJIRA):
 
 ```
 Documentos > Operacoes > ONE Drive > Suporte > JIRA

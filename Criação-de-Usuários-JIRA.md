@@ -1,4 +1,11 @@
 # Índice
+1. [Objetivo do Documento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#objetivo-do-documento)
+1. [Acessando o painel de criação](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#acessando-o-painel-de-cria%C3%A7%C3%A3o)
+1. [Validando se o usuário já existe](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#validando-se-o-usu%C3%A1rio-j%C3%A1-existe)
+1. [Criação de um usuário novo](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#cria%C3%A7%C3%A3o-de-um-usu%C3%A1rio-novo)
+1. [Atualização da planilha](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#atualiza%C3%A7%C3%A3o-da-planilha)
+1. [E-mail padrão para criação de usuário](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#e-mail-padr%C3%A3o-para-cria%C3%A7%C3%A3o-de-usu%C3%A1rio)
+1. [Finalizando o chamado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Cria%C3%A7%C3%A3o-de-Usu%C3%A1rios-JIRA#finalizando-o-chamado)
 
 ----
 
@@ -6,7 +13,7 @@
 - Instruções de como criar um usuário no JIRA para usuários Pessoa Jurídica.
 - Vai desde senhas padrão, resposta por e-mail, até atualização da planilha no Drive.
 
-### Acessando o painel de criação.
+### Acessando o painel de criação
 - Logar em uma conta com permissões de administrador no JIRA.
 - Menu da engrenagem no canto superior direito > ``Gerenciamento de Usuário``
 

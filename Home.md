@@ -1,5 +1,5 @@
 - Resumo dos assuntos encontrados nas demais páginas desta wiki.
-- Para visualizar os conteúdos, acessar o menu lateral, logo abaixo de ``Pages``.
+- Os mesmos links encontram-se no menu lateral, logo abaixo de ``Pages``
 ---
 ### Uso Geral
 1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis) - Links úteis em geral, como calculadora IP, conversor de áudio, manuais, entre outros.

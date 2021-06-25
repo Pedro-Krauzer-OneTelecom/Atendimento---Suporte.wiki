@@ -4,6 +4,7 @@
 1. [Adicionando as Gemports](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#adicionando-as-gemports)
 1. [Modificar a descrição da ONU](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#modificar-a-descri%C3%A7%C3%A3o-da-onu)
 1. [Comentário para o chamado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#coment%C3%A1rio-para-o-chamado)
+1. 
 
 ---
 ### Verificar ONUs para provisionar
@@ -56,7 +57,23 @@ ont modify PON ID desc DESCRICAO
      Endereço IP : ENDEREÇO_ATRIBUIDO
 Rx optical power : -00.00
 Tx optical power : -00.00
-Metragem: 00m
+        Metragem : 00m
 {code}
 {quote}
+```
+
+### Deletando ONU da OLT
+
+```
+display ont info by-sn SERIAL_DA_ONU
+display service-port port X/X/X ont ID
+
+Deletear todas services ports uma por uma com o comando abaixo:
+undo service-port INDEX_SERVICE_PORT
+
+após deletar todas as services ports, acessar a interface na qual a ONT está provisionada:
+interface gpon X/X
+
+Após acessar a interface pode excluir a ONT:
+ont delete PON ID
 ```

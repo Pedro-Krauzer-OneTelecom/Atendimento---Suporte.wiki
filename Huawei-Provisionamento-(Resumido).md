@@ -44,15 +44,15 @@ ont modify PON ID desc DESCRICAO
 ### Comentário para o chamado
 
 ```
-ONU SN: SERIAL_DA_ONU
-Patrimônio: ONE 0000
-Cidade: Cidade
-SSID: Nome_da_Wifi
-Senha: Senha_da_Wifi
-ppp username: pppoe_user
-ppp password: pppoe_password
-IP: 10.140.0.0
-Rx optical power: -20.00
-Tx optical power: -20.00
-Metragem: 0m
+{quote}
+{code}
+          ONU SN : 485754439EF0C0A3
+      Patrimônio : ONE 5298
+          Cidade : Novo Hamburgo
+     Endereço IP : 10.141.28.122
+Rx optical power : -19.79
+Tx optical power : -24.56
+        Metragem : 200m
+{code}
+{quote}
 ```

@@ -67,13 +67,7 @@ Tx optical power : -00.00
 ```
 display ont info by-sn SERIAL_DA_ONU
 display service-port port X/X/X ont ID
-
-Deletear todas services ports uma por uma com o comando abaixo:
 undo service-port INDEX_SERVICE_PORT
-
-após deletar todas as services ports, acessar a interface na qual a ONT está provisionada:
 interface gpon X/X
-
-Após acessar a interface pode excluir a ONT:
 ont delete PON ID
 ```

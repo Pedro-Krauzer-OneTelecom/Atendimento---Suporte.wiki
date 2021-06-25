@@ -4,7 +4,7 @@
 1. [Adicionando as Gemports](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#adicionando-as-gemports)
 1. [Modificar a descrição da ONU](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#modificar-a-descri%C3%A7%C3%A3o-da-onu)
 1. [Comentário para o chamado](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#coment%C3%A1rio-para-o-chamado)
-1. 
+1. [Deletando ONU da OLT](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)#deletando-onu-da-olt)
 
 ---
 ### Verificar ONUs para provisionar

@@ -1,12 +1,12 @@
 # Índice
-1. Objetivo do Documento
-1. Acessar CLI para ver logs
-1. Habilitar logs
-1. Rodar TCPDump para captura de pacote
-1. Captura ETH específica
-1. Deletar arquivo IPBX
-1. Verifcar origem do IP
-1. Adicionar regras de INPUT, OUTPUT, FORWARD e SIP
+1. [Objetivo do Documento](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#objetivo-do-documento)
+1. [Acessar CLI para ver logs](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#acessar-cli-para-ver-logs)
+1. [Habilitar logs](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#habilitar-logs)
+1. [Rodar TCPDump para captura de pacote](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#rodar-tcpdump-para-captura-de-pacote)
+1. [Captura ETH específica](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#captura-eth-espec%C3%ADfica)
+1. [Deletar arquivo IPBX](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#deletar-arquivo-ipbx)
+1. [Verifcar origem do IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#verifcar-origem-do-ip)
+1. [Adicionar regras de INPUT, OUTPUT, FORWARD e SIP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#adicionar-regras-de-input-output-forward-e-sip)
 
 ---
 

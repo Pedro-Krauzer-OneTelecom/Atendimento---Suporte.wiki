@@ -15,6 +15,7 @@
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy))
 1. [Comandos Parks (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Parks-(Resumido))
 1. [Huawei Provisionamento (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido))
+1. [Comandos IPBX Via SSH (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido))
 ---
 ### ITs de Uso Geral
 1. [IT 020. Ramal Digital MicroSip](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---020.-Ramal-Digital-MicroSip)

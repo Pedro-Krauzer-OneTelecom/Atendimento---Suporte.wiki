@@ -1,6 +1,12 @@
 # Índice
-Objetivo do Documento
-
+1. Objetivo do Documento
+1. Acessar CLI para ver logs
+1. Habilitar logs
+1. Rodar TCPDump para captura de pacote
+1. Captura ETH específica
+1. Deletar arquivo IPBX
+1. Verifcar origem do IP
+1. Adicionar regras de INPUT, OUTPUT, FORWARD e SIP
 
 ---
 
@@ -54,7 +60,7 @@ Requested Hangup on channel 'SIP/704-00008174'
 ipbxm2pneus*CLI>
 ```
 
-### Rodar TCPDump para captura de pacote.
+### Rodar TCPDump para captura de pacote
 
 - Acessar pasta home
 ```

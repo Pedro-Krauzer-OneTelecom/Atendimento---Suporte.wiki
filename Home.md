@@ -19,7 +19,7 @@
 1. [Comandos Huawei (Resumido PuTTy)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Huawei-(Resumido-PuTTy)) - Desde Telnets básicos até OLTs complexos.
 1. [Comandos Parks (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-Parks-(Resumido)) - Desde Telnets básicos até OLTs complexos.
 1. [Huawei Provisionamento (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Huawei-Provisionamento-(Resumido)) - Instruções resumidas, mais focadas nos códigos.
-1. [Comandos IPBX Via SSH (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)) - Comandos SSH para diversas verificações em um PABX via pUTTy.
+1. [Comandos IPBX Via SSH (Resumido)](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)) - Comandos SSH para diversas verificações em um PABX.
 ---
 ### ITs de Uso Geral
 1. [IT 020. Ramal Digital MicroSip](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/IT---020.-Ramal-Digital-MicroSip) - Como instalar um ramal no MicroSip.

@@ -7,7 +7,7 @@
 1. [Deletar arquivo IPBX](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#deletar-arquivo-ipbx)
 1. [Verifcar origem do IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#verifcar-origem-do-ip)
 1. [Adicionar regras de INPUT, OUTPUT, FORWARD e SIP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#adicionar-regras-de-input-output-forward-e-sip)
-1. Alterar data e hora do PABX
+1. [Alterar data e hora do PABX](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#alterar-data-e-hora-do-pabx)
 
 ---
 

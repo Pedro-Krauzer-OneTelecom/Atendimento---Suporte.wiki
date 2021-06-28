@@ -7,6 +7,7 @@
 1. [Deletar arquivo IPBX](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#deletar-arquivo-ipbx)
 1. [Verifcar origem do IP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#verifcar-origem-do-ip)
 1. [Adicionar regras de INPUT, OUTPUT, FORWARD e SIP](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Comandos-IPBX-Via-SSH-(Resumido)#adicionar-regras-de-input-output-forward-e-sip)
+1. Alterar data e hora do PABX
 
 ---
 
@@ -155,4 +156,24 @@ iptables -I INPUT -s 66.70.128.0/17 -j DROP
 iptables -I INPUT -s 191.234.160.0/19 -j DROP
 iptables -I INPUT -s 23.148.145.0/24 -j DROP
 iptables -I INPUT -s 104.217.248.222/18 -j DROP`
+```
+
+### Alterar data e hora do PABX
+- Comandos também encontrados [neste link](https://www.vivaolinux.com.br/dica/Data-e-hora-do-sistema).
+- Acessar via SSH o endereço do PABX.
+- Inserir o comando abaixo, editado adequadamente:
+
+```
+date {mmddhhmiyyyy.ss}
+```
+
+- Com os dados acima sendo:
+
+```
+  mm : Mês (dois dígitos ex: 04 = Abril);
+  dd : Dia do mês (dois dígitos de 01 até 31);
+  hh : Hora (formato de 24 horas);
+  mi : Minutos (dois dígitos de 00 até 60);
+yyyy : Ano (quatro dígitos);
+  ss : Segundos (dois dígitos de 00 até 60).
 ```

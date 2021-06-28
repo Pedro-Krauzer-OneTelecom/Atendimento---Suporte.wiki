@@ -1,6 +1,6 @@
 - Resumo dos assuntos encontrados nas demais páginas desta wiki.
 - Os mesmos links encontram-se no menu lateral, logo abaixo de ``Pages``
-- [Clique aqui](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/new/main) para acessar a página do console de edição rápida de código.
+- ``Para administradores:`` [clique aqui](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/new/main) para acessar o console da wiki.
 ---
 ### Uso Geral
 1. [Links Úteis](https://github.com/Pedro-Krauzer-OneTelecom/Atendimento---Suporte/wiki/Links-%C3%9Ateis) - Links úteis em geral, como calculadora IP, conversor de áudio, manuais, entre outros.
